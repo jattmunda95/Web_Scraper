@@ -1,0 +1,46 @@
+category,position,player_name,team_name,value
+Points,1,Tyrese Maxey,PHI,36
+Points,2,Kevin Durant,HOU,34
+Points,3,Anthony Edwards,MIN,33
+Points,4,Nickeil Alexander-Walker,ATL,31
+Points,4,Jalen Brunson,NYK,31
+Rebounds,1,Miles Bridges,CHA,14
+Rebounds,1,Karl-Anthony Towns,NYK,14
+Rebounds,3,Donovan Clingan,POR,12
+Rebounds,3,Anthony Davis,DAL,12
+Rebounds,3,Rudy Gobert,MIN,12
+Assists,1,Dyson Daniels,ATL,12
+Assists,2,Deni Avdija,POR,10
+Assists,3,Stephon Castle,SAS,9
+Assists,3,Jalen Johnson,ATL,9
+Assists,5,Tre Jones,CHI,8
+Blocks,1,Anthony Davis,DAL,5
+Blocks,1,Luke Kornet,SAS,5
+Blocks,3,Kevin Durant,HOU,3
+Blocks,3,Sandro Mamukelashvili,TOR,3
+Blocks,3,Jalen Smith,CHI,3
+Steals,1,Clint Capela,HOU,5
+Steals,2,Julian Phillips,CHI,4
+Steals,3,Scottie Barnes,TOR,3
+Steals,3,De'Aaron Fox,SAS,3
+Steals,3,Quentin Grimes,PHI,3
+Turnovers,1,Nickeil Alexander-Walker,ATL,6
+Turnovers,2,Anthony Davis,DAL,5
+Turnovers,3,Bam Adebayo,MIA,4
+Turnovers,3,OG Anunoby,NYK,4
+Turnovers,3,Jalen Brunson,NYK,4
+Three Pointers Made,1,Nickeil Alexander-Walker,ATL,6
+Three Pointers Made,1,Tyrese Maxey,PHI,6
+Three Pointers Made,3,Toumani Camara,POR,5
+Three Pointers Made,3,Miles McBride,NYK,5
+Three Pointers Made,5,RJ Barrett,TOR,4
+Free Throws Made,1,Anthony Edwards,MIN,11
+Free Throws Made,1,Karl-Anthony Towns,NYK,11
+Free Throws Made,3,Jalen Brunson,NYK,9
+Free Throws Made,4,Deni Avdija,POR,8
+Free Throws Made,4,Anthony Davis,DAL,8
+Fantasy Points,1,Deni Avdija,POR,58.2
+Fantasy Points,2,Kevin Durant,HOU,57.5
+Fantasy Points,3,Tyrese Maxey,PHI,56.6
+Fantasy Points,4,Dyson Daniels,ATL,55.0
+Fantasy Points,5,Anthony Davis,DAL,54.9
